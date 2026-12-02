@@ -2,6 +2,12 @@
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "plan",
   "model": "openai/gpt-6.2-sol",
+  "experimental": {
+    "video_generate": false,
+    "image_generate": {
+      "model": "openai/gpt-image-2.6-flare",
+    },
+  },
   // 階段一：每一步送給模型前，決定工具清單
   // 1. 列出所有註冊的工具（內建 + plugin + MCP）
   // 2. 對每個工具：
@@ -40,17 +46,7 @@
   //      deny  → 擋下，回錯誤給模型
   //
   // 可以使用 opencode debug agents 來列出每個 agents 最終算完的工具和 code mode 列表
-  "permissions": [ // use 9router as media provider
-    {
-      "action": "generate_image",
-      "resource": "*",
-      "effect": "deny",
-    },
-    {
-      "action": "generate_video",
-      "resource": "*",
-      "effect": "deny",
-    },
+  "permissions": [
     {
       "action": "external_directory",
       "resource": "*",
