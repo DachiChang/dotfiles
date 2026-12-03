@@ -130,7 +130,5 @@ export GOG_KEYRING_PASSWORD=''
 export OPENCODE_DISABLE_CLAUDE_CODE=1
 export EXA_API_KEY="$(<"$HOME/.secrets/exa-search")"
 export CONTEXT7_API_KEY="$(<"$HOME/.secrets/context7")"
-export NINEROUTER_URL="http://127.0.0.1:20128"
-export NINEROUTER_KEY="$(<"$HOME/.secrets/9router")"
 export CPA_URL="http://127.0.0.1:8317"
 export CPA_KEY="$(<"$HOME/.secrets/cliproxyapi-apikey")"
