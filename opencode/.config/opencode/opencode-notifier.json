@@ -17,10 +17,10 @@
     "question": "{sessionTitle}\nHas a question for you"
   },
   "sounds": {
-    "permission": "./opencode-notifier-sounds/Funk.wav",
-    "plan_exit": "./opencode-notifier-sounds/Glass.wav",
-    "complete": "./opencode-notifier-sounds/Hero.wav",
-    "error": "./opencode-notifier-sounds/Basso.wav",
-    "question": "./opencode-notifier-sounds/Submarine.wav"
+    "permission": "/Users/dachichang/.config/opencode/opencode-notifier-sounds/Funk.wav",
+    "plan_exit": "/Users/dachichang/.config/opencode/opencode-notifier-sounds/Glass.wav",
+    "complete": "/Users/dachichang/.config/opencode/opencode-notifier-sounds/Hero.wav",
+    "error": "/Users/dachichang/.config/opencode/opencode-notifier-sounds/Basso.wav",
+    "question": "/Users/dachichang/.config/opencode/opencode-notifier-sounds/Submarine.wav"
   }
 }
