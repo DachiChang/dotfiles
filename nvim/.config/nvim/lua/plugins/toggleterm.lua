@@ -29,7 +29,7 @@ return {
     })
 
     -- toggle lazygit
-    keymap({ "n", "t" }, "<LEADER>l", function()
+    keymap({ "n", "t" }, "<LEADER>\\", function()
       lazygit:toggle()
     end)
 
