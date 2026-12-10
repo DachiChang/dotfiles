@@ -97,6 +97,7 @@ eval "$(pyenv init - zsh)"
 # nvm ls-remote
 # nvm install 25 (will install the latest version of v25)
 # nvm use v25.8.1
+# nvm alias default 25
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
