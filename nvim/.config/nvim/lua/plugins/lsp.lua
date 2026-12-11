@@ -39,8 +39,10 @@ return {
       basedpyright = {},
       -- NOTE: devops
       helm_ls = {},
-      terraformls = {},
-      lemminx = {}, -- xml lsp
+      terraformls = {
+        exit_timeout = 5000, -- workaround for terraformls restart be blocked
+      },
+      lemminx = {},          -- xml lsp
       clangd = {},
       -- csharp_ls = {},
       -- intelephense = {},
