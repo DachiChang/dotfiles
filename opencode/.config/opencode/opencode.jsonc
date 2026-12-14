@@ -166,7 +166,7 @@
     },
   },
   "plugins": [
-    "@mohak34/opencode-notifier@1.3.4",
+    "@mohak34/opencode-notifier@1.4.0",
   ],
   // "references": {
   //   "goath-ddd-design": {
