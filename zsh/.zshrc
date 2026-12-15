@@ -127,6 +127,9 @@ load-nvmrc
 # GOG
 export GOG_KEYRING_PASSWORD=''
 
+# Terraform
+export CLOUDFLARE_API_TOKEN="$(<"$HOME/.secrets/cloudflare-api-token")"
+
 # opencode
 export OPENCODE_DISABLE_CLAUDE_CODE=1
 export EXA_API_KEY="$(<"$HOME/.secrets/exa-search")"
