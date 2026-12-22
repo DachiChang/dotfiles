@@ -31,7 +31,8 @@ return {
           structure = "i",
         },
         result = {
-          detail = "<CR>",
+          detail = "<Space>",
+          inspect_cell = "<CR>",
           structure = "i",
           filter = "f",
           order = false,
