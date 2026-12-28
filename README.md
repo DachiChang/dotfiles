@@ -3,8 +3,9 @@
 ## Install
 
 1. clone dotfiles to ~/
-2. install stow (brew install stow)
+2. install packages, stow included (brew bundle --file=~/dotfiles/brew/.Brewfile)
 3. cd dotfiles
+  - stow brew
   - stow zsh
   - stow nvim
   - stow tmux
@@ -16,6 +17,7 @@
 ## Uninstall
 
 1. cd dotfiles
+  - stow -D brew
   - stow -D zsh
   - stow -D nvim
   - stow -D tmux
@@ -23,6 +25,17 @@
   - stow -D alacritty
   - stow -D htop
   - stow -D opencode
+
+## Brew
+
+Edit ~/.Brewfile first, then sync
+
+Command
+  - brew bundle check -g --no-upgrade
+  - brew bundle -g --no-upgrade
+  - brew bundle cleanup -g --formula --cask --zap
+  - brew upgrade NAME
+  - brew upgrade --formula
 
 ## NeoVim
 
