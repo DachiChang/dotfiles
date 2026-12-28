@@ -1,0 +1,13 @@
+k9s:
+  cluster: arn:aws:eks:ap-northeast-1:698306514474:cluster/asgard-ai-eks-prod
+  namespace:
+    active: asgard-prod
+    lockFavorites: false
+    favorites:
+      - asgard-prod
+      - default
+  view:
+    active: v1/nodes
+  featureGates:
+    nodeShell: false
+  proxy: null

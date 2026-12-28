@@ -124,6 +124,9 @@ load-nvmrc() {
 add-zsh-hook chpwd load-nvmrc
 load-nvmrc
 
+# k9s
+export K9S_CONFIG_DIR="$HOME/.config/k9s"
+
 # GOG
 export GOG_KEYRING_PASSWORD=''
 

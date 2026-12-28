@@ -1,0 +1,7 @@
+views:
+  v1/nodes:
+    sortColumn: GROUP:asc
+    columns:
+      - GROUP:.metadata.labels.eks\.amazonaws\.com/nodegroup
+      - ZONE:.metadata.labels.topology\.kubernetes\.io/zone
+      - TYPE:.metadata.labels.beta\.kubernetes\.io/instance-type

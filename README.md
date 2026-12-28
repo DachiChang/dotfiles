@@ -12,6 +12,7 @@
   - stow misc
   - stow alacritty
   - stow htop
+  - stow k9s
   - stow opencode
 
 ## Uninstall
@@ -24,6 +25,7 @@
   - stow -D misc
   - stow -D alacritty
   - stow -D htop
+  - stow -D k9s
   - stow -D opencode
 
 ## Brew
