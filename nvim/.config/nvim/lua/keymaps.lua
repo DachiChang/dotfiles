@@ -51,8 +51,16 @@ keymap.set("x", "<BS>", "in", { remap = true })
 keymap.set("n", "cc", "gcc", { remap = true })
 keymap.set("x", "cc", "gc", { remap = true })
 
--- Temporary disable hightlight
-keymap.set("n", "<ESC>", ":noh<CR>")
+-- Disable hightlight
+-- Disable multi-cursor
+local multicursor_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+keymap.set("n", "<ESC>", function()
+  vim.cmd("nohlsearch")
+  vim.api.nvim_buf_clear_namespace(0, multicursor_ns, 0, -1)
+end)
+
+-- Place multicursors on every match and enable follow mode
+keymap.set({ "n", "x" }, "<LEADER>m", "zq*1q=")
 
 -- Use cp shortcut to copy editing file path
 keymap.set("n", "cp", ":let @+=expand('%:p:h')<CR>")
