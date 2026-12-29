@@ -27,5 +27,5 @@ foreground = "#cac5b5"
 background = "#1c1c1c"
 
 [keyboard]
-# Shift+Return sends ESC+Enter (same as Option+Enter) to work in tmux
-bindings = [{ key = "Return", mods = "Shift", chars = "\u001b\r" }]
+# Shift+Return sends Ctrl+J to insert a newline in OpenCode
+bindings = [{ key = "Return", mods = "Shift", chars = "\n" }]
