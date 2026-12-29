@@ -64,11 +64,6 @@
     },
     {
       "action": "external_directory",
-      "resource": "~/skills/*",
-      "effect": "allow"
-    },
-    {
-      "action": "external_directory",
       "resource": "~/.agents/skills/*",
       "effect": "allow"
     },
@@ -107,9 +102,6 @@
     },
   },
   "snapshots": false,
-  "skills": [
-    "~/skills",
-  ],
   "worktree": {
     "directory": "../",
   },
