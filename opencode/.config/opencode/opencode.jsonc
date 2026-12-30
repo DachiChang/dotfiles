@@ -54,7 +54,7 @@
     },
     {
       "action": "external_directory",
-      "resource": "{env:TMPDIR}*",
+      "resource": "/private{env:TMPDIR}*",
       "effect": "allow",
     },
     {
