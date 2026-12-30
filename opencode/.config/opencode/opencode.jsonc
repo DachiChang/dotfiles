@@ -59,6 +59,11 @@
     },
     {
       "action": "external_directory",
+      "resource": "{env:TMPDIR}*",
+      "effect": "allow",
+    },
+    {
+      "action": "external_directory",
       "resource": "~/dotfiles/*",
       "effect": "allow",
     },
