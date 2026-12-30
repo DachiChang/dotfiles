@@ -5,7 +5,7 @@ tap "anomalyco/tap"
 cask "1password"
 cask "azure-cli"
 cask "docker-desktop"
-cask "karabiner-elements"
+cask "karabiner-elements" # 鍵盤改鍵
 cask "microsoft-teams"
 cask "pritunl"
 cask "slack"
