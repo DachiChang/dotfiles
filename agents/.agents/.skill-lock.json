@@ -176,6 +176,16 @@
       "sourceUrl": "https://github.com/zarazhangrui/frontend-slides.git",
       "updatedAt": "2026-12-30T00:59:42.855Z"
     },
+    "gemini-tts": {
+      "commit": "aa61dfb19b442c70e48188c716d02b94f3c94d56",
+      "installedAt": "2026-12-30T01:02:55.520Z",
+      "skillFolderHash": "ea36504896b0b82169f7578dd89065fb184c4b950cf1d8d1b467eded15f20d7d",
+      "skillPath": "gemini-tts/SKILL.md",
+      "source": "dachichang/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dachichang/skills.git",
+      "updatedAt": "2026-12-30T01:02:55.520Z"
+    },
     "gog": {
       "commit": "917594538f30f3c10ad2466343f4be4e8edc50cd",
       "installedAt": "2026-05-06T03:54:28.320Z",
@@ -282,6 +292,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/jeffallan/claude-skills.git",
       "updatedAt": "2026-12-30T00:59:42.047Z"
+    },
+    "leave-hours": {
+      "commit": "aa61dfb19b442c70e48188c716d02b94f3c94d56",
+      "installedAt": "2026-12-30T01:02:55.520Z",
+      "skillFolderHash": "220602a4be444d8d208f6bad8d4ad78c1233b605717c0e07ee74026bc5629bf5",
+      "skillPath": "leave-hours/SKILL.md",
+      "source": "dachichang/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dachichang/skills.git",
+      "updatedAt": "2026-12-30T01:02:55.520Z"
+    },
+    "off-duty": {
+      "commit": "aa61dfb19b442c70e48188c716d02b94f3c94d56",
+      "installedAt": "2026-12-30T01:02:55.520Z",
+      "skillFolderHash": "a4c9aca080ccda66ddc3da933f013a1dd33e09ca8dc9cf5b7b0074b99f8d16d7",
+      "skillPath": "off-duty/SKILL.md",
+      "source": "dachichang/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dachichang/skills.git",
+      "updatedAt": "2026-12-30T01:02:55.520Z"
     },
     "pr": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
@@ -413,6 +443,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-30T00:59:41.349Z"
+    },
+    "tools-update": {
+      "commit": "aa61dfb19b442c70e48188c716d02b94f3c94d56",
+      "installedAt": "2026-12-30T01:02:55.520Z",
+      "skillFolderHash": "77d0594533b2aa47ea6aa058c4d0476464e9c0d65b1ac6b460a7d4a6b11de0c9",
+      "skillPath": "tools-update/SKILL.md",
+      "source": "dachichang/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dachichang/skills.git",
+      "updatedAt": "2026-12-30T01:02:55.520Z"
     },
     "triage": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
