@@ -14,6 +14,7 @@
   - stow htop
   - stow k9s
   - stow opencode
+  - stow agents
 
 ## Uninstall
 
@@ -27,6 +28,17 @@
   - stow -D htop
   - stow -D k9s
   - stow -D opencode
+  - stow -D agents
+
+## Agents
+
+### skills
+
+Reference
+  - https://github.com/vercel-labs/skills
+
+Command
+  - npx skills update -g -y
 
 ## Brew
 
