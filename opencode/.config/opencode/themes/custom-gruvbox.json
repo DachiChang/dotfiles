@@ -44,7 +44,7 @@
       }
     },
     "background": {
-      "base": "transparent",
+      "base": "#1c1c1c00",
       "raised": {
         "base": "$hue.neutral.700",
         "high": "$hue.neutral.600",
